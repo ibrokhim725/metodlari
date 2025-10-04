@@ -1,0 +1,10 @@
+son1=(input("Ismingizni kiriting: "))
+son2=(input('Familiyangizni kiriting: '))
+print(son1.upper())
+print(son2.upper())
+text1=(input('Gapni kiriting: '))
+print(len(text1))
+print(text1.find('yosh'))
+print(text1.strip())
+text2="Sani ismin nima. "
+print(text2[-1:-18:-1])
